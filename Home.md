@@ -2,9 +2,10 @@
 
 ## Inhoudsopgave
 
-[1.1 - Competitor Analysis](https://github.com/CountNick/Project-Tech/wiki/1.1---Competitor-Analysis)
-[1.1 - Moodboard](https://github.com/CountNick/Project-Tech/wiki/1.2-Moodboard)
-[1.1 - Competitor Analysis](https://github.com/CountNick/Project-Tech/wiki/1.1---Competitor-Analysis)
-[1.1 - Competitor Analysis](https://github.com/CountNick/Project-Tech/wiki/1.1---Competitor-Analysis)
-[1.1 - Competitor Analysis](https://github.com/CountNick/Project-Tech/wiki/1.1---Competitor-Analysis)
-[1.1 - Competitor Analysis](https://github.com/CountNick/Project-Tech/wiki/1.1---Competitor-Analysis)
+* ### [1.1 - Competitor Analysis](https://github.com/CountNick/Project-Tech/wiki/1.1---Competitor-Analysis)
+* ### [1.2 - Moodboard](https://github.com/CountNick/Project-Tech/wiki/1.2-Moodboard)
+* ### [1.3 - Styltile](https://github.com/CountNick/Project-Tech/wiki/1.3-Style-Tile)
+* ### [2.1 - Job Stories](https://github.com/CountNick/Project-Tech/wiki/1.4-Job-Stories)
+* ### [2.2 Sitemap & Flowchart (LoFi) Feature](https://github.com/CountNick/Project-Tech/wiki/2.2---Sitemap-&-Flowchart-(LoFi)-Feature)
+* ### [2.3 - Testplan](https://github.com/CountNick/Project-Tech/wiki/2.3-Testplan)
+* ### [3.1 - Linters](https://github.com/CountNick/Project-Tech/wiki/3.1-Linters)
