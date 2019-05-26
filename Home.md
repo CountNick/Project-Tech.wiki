@@ -1,5 +1,7 @@
 # Project Tech documentatie - Anarchy dating
 
+![Anarchy Dating logo](https://github.com/CountNick/Project-Tech/blob/master/Wiki_img/LogoRoze.png?raw=true)
+
 ## Inhoudsopgave
 
 ### _Week 1_
