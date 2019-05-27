@@ -23,3 +23,4 @@
 * ### [3.2 - Testresultaten](https://github.com/CountNick/Project-Tech/wiki/3.2-Testresultaten)
 
 ### _Week 4_
+* ### [4.1 - Linters](https://github.com/CountNick/Project-Tech/wiki/4.1-Linters)
