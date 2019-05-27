@@ -13,8 +13,10 @@
 
 ### _Week 2_
 * ### [2.1 - Concept](https://github.com/CountNick/Project-Tech/wiki/2.1-Concept)
-* ### [2.2 Sitemap & Flowchart (LoFi) Feature](https://github.com/CountNick/Project-Tech/wiki/2.2---Sitemap-&-Flowchart-(LoFi)-Feature)
+* ### [2.2 - Flowchart gehele concept](https://github.com/CountNick/Project-Tech/wiki/2.2-Flowchart-gehele-concept)
+* ### [2.3 Sitemap & Flowchart (LoFi) Feature](https://github.com/CountNick/Project-Tech/wiki/2.2---Sitemap-&-Flowchart-(LoFi)-Feature)
 * ### [2.3 - Testplan](https://github.com/CountNick/Project-Tech/wiki/2.3-Testplan)
+* ### [2.4 - Flowchart uit te werken feature](https://github.com/CountNick/Project-Tech/wiki/2.4-Flowchart-uit-te-werken-feature)
 
 ### _Week 3_
 * ### [3.1 - Linters](https://github.com/CountNick/Project-Tech/wiki/3.1-Linters)
