@@ -19,4 +19,7 @@
 * ### [2.4 - Flowchart uit te werken feature](https://github.com/CountNick/Project-Tech/wiki/2.4-Flowchart-uit-te-werken-feature)
 
 ### _Week 3_
-* ### [3.1 - Linters](https://github.com/CountNick/Project-Tech/wiki/3.1-Linters)
+* ### [3.1 - Testplan](https://github.com/CountNick/Project-Tech/wiki/3.1-Testplan)
+* ### [3.2 - Testresultaten](https://github.com/CountNick/Project-Tech/wiki/3.2-Testresultaten)
+
+### _Week 4_
