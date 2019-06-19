@@ -22,5 +22,9 @@
 * ### [3.1 - Testplan](https://github.com/CountNick/Project-Tech/wiki/3.1-Testplan)
 * ### [3.2 - Testresultaten](https://github.com/CountNick/Project-Tech/wiki/3.2-Testresultaten)
 
-### _Week 4_
+### _Technical Research_
 * ### [4.1 - Linters](https://github.com/CountNick/Project-Tech/wiki/4.1-Linters)
+* ### [4.2 - Shell](https://github.com/CountNick/Project-Tech/wiki/4.2-Shell)
+* ### [4.3 - Code editors](https://github.com/CountNick/Project-Tech/wiki/4.3-Code-editors)
+* ### [4.4 - Code editor customisation](https://github.com/CountNick/Project-Tech/wiki/4.4-Code-editor-Customization)
+* ### [4.5 - Github Workflow](https://github.com/CountNick/Project-Tech/wiki/4.5-GitHub-Workflow)
